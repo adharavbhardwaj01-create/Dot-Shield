@@ -1,0 +1,8 @@
+.sc { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; font: 12px 'Cascadia Mono', Consolas, 'Courier New', monospace; letter-spacing: .2em; text-transform: uppercase; color: #fff; text-align: center; background: #000; }
+.sc .r { width: 6px; height: 6px; border-radius: 50%; background: #d71921; }
+.sc .card { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 34px 44px; border-radius: 26px; max-width: 82%; border: 1px solid rgba(255,255,255,.12); }
+.sc .title { font-size: 22px; font-weight: 700; letter-spacing: .22em; }
+.sc .sub { font-size: 11px; line-height: 1.7; letter-spacing: .18em; color: rgba(255,255,255,.55); }
+.sc-sideeye .card { background: rgba(215,25,33,.16); border-color: rgba(215,25,33,.7); }
+.sc-sideeye .sub { color: rgba(255,255,255,.82); }
+.sc-fault .title { color: #d71921; }

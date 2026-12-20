@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src app://local; style-src app://local; img-src data:">
+<link rel="stylesheet" href="ui.css">
+<title>DotShield</title>
+</head>
+<body>
+<header><b>DOTSHIELD</b><i id="led"></i></header>
+<canvas id="word"></canvas>
+<p id="sub" class="dim"></p>
+<canvas id="field"></canvas>
+<div class="read dim"><span>YAW <b id="ry">+00</b></span><span>PITCH <b id="rp">+00</b></span><span>GAZE <b id="rg">0.00</b></span></div>
+<hr>
+<div class="row">PROTECTION <button class="tg" id="t-enabled" role="switch"><span></span></button></div>
+<div class="row">2ND VIEWER <button class="tg" id="t-watchViewers" role="switch"><span></span></button></div>
+<div class="row">SHIELD MESSAGES <button class="tg" id="t-overlayMessages" role="switch"><span></span></button></div>
+<div class="row">OPEN AT LOGIN <button class="tg" id="t-openAtLogin" role="switch"><span></span></button></div>
+<div class="seg" id="sens"><button data-v="strict">STRICT</button><button data-v="balanced">BALANCED</button><button data-v="lenient">LENIENT</button></div>
+<div class="row small">LOCK AFTER ABSENCE</div>
+<div class="seg" id="lock"><button data-v="0">OFF</button><button data-v="1">1M</button><button data-v="3">3M</button><button data-v="5">5M</button><button data-v="10">10M</button></div>
+<div class="btns"><button class="ghost" id="b-recal">RECALIBRATE</button><button class="ghost" id="b-pause">PAUSE 10S</button></div>
+<p id="warn" class="red"></p>
+<button class="ghost" id="b-cam" hidden>OPEN CAMERA SETTINGS</button>
+<hr>
+<div class="row"><span id="foot" class="dim small"></span><button class="ghost" id="b-quit">QUIT</button></div>
+<p class="dim small">CTRL+ALT+ESC  PAUSE / RE-ARM</p>
+<script src="ui.js"></script>
+</body>
+</html>

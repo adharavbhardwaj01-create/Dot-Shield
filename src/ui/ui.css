@@ -1,0 +1,31 @@
+:root { --red: #d71921; --line: rgba(255,255,255,.18); --dim: rgba(255,255,255,.45); }
+* { box-sizing: border-box; margin: 0; }
+html, body { background: #000; color: #fff; user-select: none; -webkit-user-select: none; }
+html { overflow-y: auto; }
+::-webkit-scrollbar { display: none; }
+body { width: 320px; padding: 16px 18px; font: 10px/1.45 'Cascadia Mono', Consolas, 'Courier New', monospace; letter-spacing: .16em; text-transform: uppercase; display: flex; flex-direction: column; gap: 10px; }
+header { display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: .3em; }
+#led { width: 7px; height: 7px; border-radius: 50%; background: #fff; }
+#led.on { background: var(--red); }
+.dim { color: var(--dim); }
+.small { font-size: 9px; }
+.red { color: var(--red); font-size: 9px; letter-spacing: .1em; }
+hr { border: 0; border-top: 1px solid var(--line); }
+canvas { display: block; }
+#field { margin: 0 auto; }
+#word { min-height: 38px; }
+.read { display: flex; justify-content: space-between; font-size: 9px; }
+.read b { color: #fff; font-weight: 400; }
+.row { display: flex; justify-content: space-between; align-items: center; min-height: 22px; }
+button { font: inherit; letter-spacing: inherit; text-transform: inherit; color: #fff; background: none; border: 0; cursor: pointer; }
+.tg { width: 40px; height: 20px; border: 1px solid var(--line); border-radius: 10px; position: relative; }
+.tg span { position: absolute; top: 3px; left: 4px; width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,.35); transition: left .12s, background .12s; }
+.tg[aria-checked="true"] span { left: 22px; background: var(--red); }
+.seg { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.seg button { flex: 1; padding: 7px 0; font-size: 9px; }
+.seg button.on { background: #fff; color: #000; }
+.btns { display: flex; gap: 8px; }
+.ghost { border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 9px; }
+.ghost:hover, .seg button:hover:not(.on) { background: rgba(255,255,255,.08); }
+.ghost:active { opacity: .6; }
+[hidden] { display: none !important; }
